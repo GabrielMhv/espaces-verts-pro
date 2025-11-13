@@ -1,0 +1,27 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.log
+
+# Dossier de build (si vous utilisez des outils de build)
+dist/
+build/
+node_modules/
+
+# Fichiers de configuration locale
+.env
+.env.local
+config.local.js

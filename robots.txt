@@ -1,0 +1,12 @@
+# Fichier robots.txt pour Espaces Verts Pro
+# Ce fichier indique aux moteurs de recherche comment indexer le site
+
+User-agent: *
+Allow: /
+
+# Désactiver l'indexation de certains fichiers/dossiers si nécessaire
+# Disallow: /admin/
+# Disallow: /private/
+
+# Lien vers le sitemap (à créer et mettre à jour avec votre domaine)
+# Sitemap: https://votresite.com/sitemap.xml
